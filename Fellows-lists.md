@@ -1,0 +1,2 @@
+- e.g. AAAI just announced new fellows
+  - https://twitter.com/RealAAAI/status/947985533887684608
