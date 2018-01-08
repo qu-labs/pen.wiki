@@ -6,3 +6,5 @@
 |--------|---|
 |CITE-seq|[10.1038/nmeth.4380](https://doi.org/10.1038/nmeth.4380)|
 |GUIDE-seq|[10.1038/nbt.3117](https://doi.org/10.1038/nbt.3117)|
+|INC-seq|[10.1186/s13742-016-0140-7](https://doi.org/10.1186/s13742-016-0140-7)|
+|NanoAmpli-seq|[10.1101/244517](https://10.1101/244517)|
