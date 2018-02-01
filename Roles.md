@@ -2,5 +2,4 @@
 - https://angel.co/labgenius/jobs/314948-bioinformatician
   - https://labgenius.workable.com/j/E6599BE104
 - https://angel.co/7-bridges/jobs/293293-software-engineer
-- https://angel.co/decibel-insight/jobs/227888-graduate-software-engineer
 - https://angel.co/cytora/jobs/280840-junior-data-engineer
